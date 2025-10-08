@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "ExtendEditor",
+			"Path": "..\\Source\\ExtendEditor.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "ExtendEditorEditor",
+			"Path": "..\\Source\\ExtendEditorEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

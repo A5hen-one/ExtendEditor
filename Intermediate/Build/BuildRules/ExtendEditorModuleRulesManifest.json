@@ -1,0 +1,9 @@
+{
+	"SourceFiles": [
+		"D:\\ExtendEditor\\Source\\ExtendEditor\\ExtendEditor.Build.cs",
+		"D:\\ExtendEditor\\Plugins\\SuperManager\\Source\\SuperManager\\SuperManager.Build.cs",
+		"D:\\ExtendEditor\\Source\\ExtendEditor.Target.cs",
+		"D:\\ExtendEditor\\Source\\ExtendEditorEditor.Target.cs"
+	],
+	"EngineVersion": "5.3.2"
+}
